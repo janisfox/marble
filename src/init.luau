@@ -9,8 +9,8 @@
 | $$ | $$ | $$|  $$$$$$$| $$      | $$$$$$$/| $$|  $$$$$$$
 |__/ |__/ |__/ \_______/|__/      |_______/ |__/ \_______/
 
-Marble Authentication System
-xlch_studios() 2026 ©
+Marble Authentication System v1.1.0
+nyxyl.dev 2026 ©
 founded by janis (@the_h0lysandwich)
 
 A robust, scalable role-based authorization system with cross-server support.
